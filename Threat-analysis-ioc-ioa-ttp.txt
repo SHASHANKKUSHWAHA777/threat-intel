@@ -1,0 +1,63 @@
+IOC vs IOA vs TTP
+These 3 concepts form the foundation of threat analysis 
+
+IOC : Indicator of Compromise
+An IOC is an observable artefact that may indicate a system has been compromised
+
+Examples:
+Malicious IP address
+Suspicious domain 
+Malicious URL
+File hash (MD5, SHA-1, SHA-256)
+Malicious email address
+
+
+IOA : Indicator of Attack
+IOA focuses on suspicious activities or behavious that suggest an attack is occuring
+
+Examples:
+Word launching PowerShell unexpectedly
+An Application spawning an unusual child process
+Unusual credential access activity
+A process creating suspicious scheduled tasks
+
+
+TTP: Tactics, Techniques and Procedures
+TTPs describe how an adversary conducts operations
+
+Tactic - why?
+eg Credential access
+
+Technique - How?
+eg OS credential dumping
+
+Procedure - Exact implementation
+eg a particular observed sequence of commands and tools
+
+
+Example
+One attack, three perspectives
+IOC : what artefact did we find?
+A sus executable has a particular sha-256 hash
+
+IOA : what behaviour did we observe?
+AN unexpected process is accessing credential-related resources
+
+TTP: What adversary method does this represent?
+Credential Access thru a known technique
+
+
+IOC
+Artefact based , can become outdated and can be blocked
+
+IOA
+Behaviour based, Often more resilient and can trigger alerts
+
+TTP
+Method-based, Usually more resilient and can guide detection
+
+
+APT research perspective : IOC alone is not enough to attribute an attack. Different actors can reuse the same IP, malware or infrastructure.
+
+A combination of TTPs, infrastructure, victimology, timing and campaign context provides stronger analytical evidence.
+
