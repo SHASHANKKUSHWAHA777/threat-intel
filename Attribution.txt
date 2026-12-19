@@ -1,0 +1,22 @@
+Attrubution - Who is behind the attack?
+Attribution means assessing which threat actor may be responsible for a particular cyberattack or campaign.
+
+For example:
+An Attack targets a defence organisation . You discover:
+ - A particular malware family
+ - Infrastructre previously associated with an APT group
+ - Similar phishing techniques to an older campaign
+ - Victimology consistent with that group's historical targeting
+
+ You may suspecet a particular threat actor
+ But here's the catch: Suspicion is not attribution
+
+ think it like other APT group mimicking some of the above written tactics or some other APT group to put them in trouble.ALthough they can just mimic the tactics not the whole infra and in some cases the exact malware. Bwahahahah.
+
+ Five dimensions used in attribution
+ 1. TTPs - Does the actor use similar techniques?
+ 2. Infrastructure - Are domains/IPs connected to previous operations>?
+ 3. Malware - Are tools or code similarities present?
+ 4. Victimology - Does the target match their interests?
+ 5. Context - Does the timing and geopolitical context support the hypothesis?
+ 
