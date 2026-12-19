@@ -1,0 +1,41 @@
+Types of cti
+Four types of Cyber threat intelligence
+
+1. Strategic :
+Main qn - What is Overall threat? 
+Audience(qn asked to) - CISO, Management
+
+2. Operational :
+Main qn - What campaign or operation is happening?
+Audience - CTI teams
+
+3. Tactical :
+Main qn - How does the adversary operate?
+Audience - THreat hunters , Defenders
+
+4.Technical :
+Main qn - What exact indicators can we detect?
+Audience - SOC, incident responders
+
+Real life example
+Suppose an APT group targetting defence organisations
+
+1. Strategic
+Threat Landscape - Nation-state espionage targeting defence and aerospace organisations is a significant strategic risk.
+
+2. Operational 
+Campaign Intelligence - A coordinated campaign is targeting defence-sector exmployees through spear-phishing.
+
+3. Tactical 
+Adversary Techniques - The attacker uses spear-phishing, malicious attachments, persistence and credential access.
+
+4. Technical
+Detection Intelligence - Specific malicious file hashes, domains, IPs, URLs and YARA/Sigma detection rules.
+
+Overall, 
+Strategic = Big picture
+Operational = Campaign
+Tactical = Behaviour
+Technical = Indicators
+
+##Interview trap - MITRE ATT&CK techniques are generally tactical intelligence , whereas a file hash or malicious domain is technical intelligence.
