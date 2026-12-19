@@ -1,0 +1,38 @@
+cti is all about collecting , processing , analysing and disseminating(delivering) information about cyber threats to support security decisions.
+
+CTI lifecycle has 6 stages mainly which is also called cti inteeligence pipeline
+1. planning and direction 
+what intelligence is needed and why?
+eg identifying apt groups targetting indian defence organisations
+
+2. Collection
+gathering raw info from different sources
+eg reports , malware samples , logs , dns records etc
+
+3. Processing 
+converting athat stage2 raw info into structured and usable data
+eg extracting IOCs , dedup, normalizing timestamps, parse logs, or even map it out on neoj
+
+4. Analysis
+Find relationships, patterns, TTPs(tactic,technique and procedures) and adversary behaviour.
+eg correlating malware, infrastructure and attack techniques
+
+5. Dissemination
+Deliver intelligence to the people who need it
+APT report , IOC sheet , detection rules and executive briefing
+
+6. Feedback
+Evaluate whether the intelligence was useful and refine requirements
+eg did the soc detect the activity? was the report actionable?
+
+REAL WORLD EXAMPLES
+Investigating a suspected APT campaign targeting Indian government organisations
+
+1. Planning - Investigate attacks targetting government entities
+2. Collection - Collect reports , malware analysis and infrastructure data related to the attacks
+3. Processing - Extract useful info like domains, hashes, IPs and timestamps
+4. Analysis - Identify common TTPs and infrastructure relationships
+5. Dissemination - Publish a technical intelligence report
+6. Feedback - Check detection coverage and update findings regularly
+
+##Imp - CTI lifecycle is iterative , not strictly linear. New findings can send u back to collection or change your intelligence requirements.
