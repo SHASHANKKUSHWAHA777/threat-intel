@@ -20,3 +20,25 @@ An Attack targets a defence organisation . You discover:
  4. Victimology - Does the target match their interests?
  5. Context - Does the timing and geopolitical context support the hypothesis?
  
+Attribution difference :
+You must communicate how confident you are in your conclusion
+- High confidence (strong) - multiple independent, reliable sources support the assessment.
+- Medium confidence (moderate) - Credible evidence exists, but alternative explanations remain.
+- Low confidence (weak) - Limited , ambiguous or poorly corroborated evidence.
+
+CISA's indicator confidence guidance also considers source reliability, event context and the analyst's knowledge.
+
+##Important concepts:
+- False flag : An attacker deliberately creates evidence to implicate another actor.
+- False attribution : Incorrectly associating activity with a threat actor.
+- Cluster : A collection of related intrusion activities.
+- Threat actor alias : Different names used by different security vendors for petentially related groups.
+
+APT analysis rule : Never attribute an attack to a country merely because the victim and attacker appear geopolitically relevent.
+
+Your report should distinguish : 
+1. Observed facts
+2. Analytical assessments
+3. Hypotheses
+4. Confidence level
+5. Alternative explanations
