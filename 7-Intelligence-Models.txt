@@ -1,0 +1,55 @@
+Two models are particularly important for your specialization.
+
+A. Diamond Model of Intrusion Analysis
+The diamond model analyses an intrusion through four core elements:
+
+1. Adversary - Who is conducting the activity?
+2. Infrastructure - What systems or resources are used?
+3. Capability - What tools, malware or techniques are used>
+4. Victim - Who is being targeted?
+
+Example
+Suppose a malicious email campaign targets an aerospace company.
+1. Adversary - Unknown threat actor.
+2. Infrastructure - Suspicious email doamin and hosting infrastructure
+3. Capability - Malicious document and associated malware.
+4. Victim - Aerospace organisation
+
+The four elements help you organise evidence and discover relationships.
+
+Why APT analysts need it: it helps connect seemingly separate incidents through shared infrastructure, capabilities or victims.
+Original reference : https://securityandtechnology.org/wp-content/uploads/2020/07/diamond.pdf
+
+
+B. Cyber Kill Chain
+Developed by Lockheed Martin, this model describes seven stages of a typical cyber intrusion.
+
+Stage
+1. Reconnaissance - Target research
+2. Weaponization - Preparing malicious payloads
+3. Delivery - Sending or delivering payload
+4. Exploitation - Triggering vulnerability or execution
+5. Installation - Establishing presence
+6. Command & Control - Communicating with compromised systems
+7. Actions on Objectives - Achieving the attacker's goal
+
+Example: An espionage campaign may aim to collect confidential documents and exfiltrate them.
+You can map observed events to the relevant stages and identify where defenders could have interrupted the intrusion.
+Original reference : https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/documents/cyber/Gaining_the_Advantage_Cyber_Kill_Chain.pdf
+
+
+
+
+Diamond model vs Cyber kill chain
+Diamond model : 
+connects intrusion elements
+Who, what, where, against whom
+Useful for correlation
+
+Cyber kill chain :
+Describes attack stages
+What happened in the attack
+Useful for intrusion progression
+
+Use both together in your research. They answer different questions.
+
