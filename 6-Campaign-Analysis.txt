@@ -1,0 +1,27 @@
+Campaign Analysis
+This is where APT research becomes genuinely interesting.
+An incident is one security event or intrusion.
+A campaign is a set of related malicious operations that may share an objective, infrastructure, tools or other characteristics.
+
+Example
+Imagine you discover three incidents:
+Incident A - Spear-phishing targeting a defence company
+Incident B - Similar malware targeting an aerospace company
+Incident C - Related infrastructure targeting a government organisation
+
+Now you investigate : 
+Are the malware samples related?
+are the domains registered around similar periods?
+do the samples share code or configuration?
+are the TTP's consistent?
+is there a common targetting pattern?
+are the incidents independently corroborated?
+
+If enough evidence supports a relationship , you can assess that these incidents may belong to a common campaign.
+
+##The important distinction
+Correlation does not automatically mean common attribution.
+
+Two APT groups can use the same malware. One group can use another group's infrastructure. A shared hosting provider doesn't establish a relationship.
+
+Projet - Multi-incident APT campaign correlation
