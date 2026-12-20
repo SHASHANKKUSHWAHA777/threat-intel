@@ -1,0 +1,61 @@
+MITRE ATT&CK Framework
+(Master this for APT research)
+
+MITRE ATT&CK is a knowledge base of adversary behaviour based on real-world observations.
+
+It is NOT simply a list of hacking techniques.
+It helps analysts understand and document how adversaries operate.
+
+Three important components.
+1. Tactic - Why? - Credential access
+2. Technique - How? - OS credential dumping
+3. Sub-technique - More specifically how? - LSASS Memory
+
+Enterprise ATT&CK Matrix
+1.  Reconnaissance
+2.  Resource Development
+3.  Initial Access
+4.  Execution
+5.  Persistence
+6.  Privilege Escalation
+7.  Stealth
+8.  Defense Impairment
+9.  Credential Access
+10. Discovery
+11. Lateral Movement
+12. Collection
+13. Command and Control
+14. Exfiltration
+15. Impact
+
+These are the current Enterprise tactic categories shown in the MITRE knowledge base.
+
+How to use it as an APT analyst
+Suppose you read a public threat report describing an attack.
+You identify these observed behaviours:
+
+Observed Behaviours and ATT&CK mapping
+1. Spear-phishing email - T1566
+2. Malicious Powershell Execution - T1059.001
+3. Scheduled task persistence - T1053.005
+4. LSASS credential dumping - T1003.001
+5. Data sent to external server - Investigate appropriate Exfiltration technique
+
+These are example mappings. Always validate the exact technique and sub-technique against the current MITRE documentation.
+
+Your actual workflow
+1. Read a threat research report
+2. Extract observed behaviours
+3. Identify the relevant MITRE techniques
+4. Verify each technique's description.
+5. Record evidence supporting the mapping.
+6. Build an ATT&CK Navigator layer.
+7. Identify detection opportunities and coverage gaps.
+
+##VeryImportant - Dont map a technique just because it sounds relevant. There must be evidence in the source report.
+
+Useful resources:
+MITRE ATT&CK Getting started
+Enterprise ATT&CK Matrix
+ATT&CK Navigator
+
