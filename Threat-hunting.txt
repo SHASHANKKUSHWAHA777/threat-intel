@@ -1,0 +1,35 @@
+Threat hunting
+Threat hunting means proactively searching for amalicious activity that may have escaped existing security controls.
+
+Tradiotional security monitoring:
+- Alert Driven security :
+      SIEM detects suspicious activity -> Analyst investigates
+- Threat hunting :
+    -Hypothesis-driven security
+        Analyst develops a hypothesis -> Searches telemetry -> Validates or rejects it
+
+How threat hunting works :
+Suppose your hypothesis is :
+"An adversary may be using compromised legit accounts to access sensitive systems."
+
+Your investigations:
+1. Identify unusual login patterns.
+2. Compare login locations and times.
+3. Investigate authentication logs.
+4. Look for unusual access to sensitive resources.
+5. Correlate activity accross accounts and endpoints.
+6. Decide whether the hypothesis is supported 
+
+Three types of hunting
+1. Hypothesis driven - Start with a suspected attacker behaviour.
+2. IOC-driven - search for known malicious indicators.
+3. Situational - Hunt based on emerging threats or new vulnerabilities.
+
+Tools worth learning :
+- Wireshark
+- Splunk
+- Elastic Security
+- Sysmon
+- Velociraptor
+
+Project - window sysmon threat-hunting investigation
